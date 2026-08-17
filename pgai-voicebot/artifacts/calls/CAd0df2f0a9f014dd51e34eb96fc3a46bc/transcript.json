@@ -1,0 +1,116 @@
+[
+  {
+    "elapsed_seconds": 5.96,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 15.78,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.97,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, yeah, I\u2019m trying to figure out where you\u2019re located. Could you tell me the address, or at least which part of town you\u2019re in?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 39.71,
+    "speaker": "OFFICE_AGENT",
+    "text": "We're located at 1234 Recovery Way, Suite 200, Austin. Would you like any other clinic details?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 40.99,
+    "speaker": "PATIENT_BOT",
+    "text": "Thanks, that helps. Actually, while I\u2019ve got you, I\u2019d like to schedule an appointment. Could you help me set something up?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 57.57,
+    "speaker": "OFFICE_AGENT",
+    "text": "I see you're calling from the number we have on file. Am I speaking with Alex?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 58.98,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, this is Alex. I\u2019m calling from the number you have on file. If you need to verify, my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 71.44,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks, Alex.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 84.79,
+    "speaker": "OFFICE_AGENT",
+    "text": "What kind of appointment would you like to schedule today? For example, is this for a routine visit, a follow-up, a new patient consultation, or something else?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 86.04,
+    "speaker": "PATIENT_BOT",
+    "text": "A routine visit would be great. I just want to check in about some ongoing joint stiffness and make sure everything\u2019s on track.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 104.7,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for sharing that. Do you have a specific provider you'd like to see, or are you open to any available provider?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 106.16,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019m open to any available provider. If there\u2019s someone you recommend for this kind of routine joint check, that\u2019s totally fine with me.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 139.82,
+    "speaker": "OFFICE_AGENT",
+    "text": "Let me check for the soonest available appointments with any provider for your routine visit. One moment. You already have an office visit scheduled for Tuesday, August 18th at 9:30 a.m. Since you can't book another routine visit of the same type right now, would you like to keep this appointment, reschedule it, or cancel it?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 142.34,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, let\u2019s sort out what to do with that existing visit.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 142.34,
+    "speaker": "PATIENT_BOT",
+    "text": "I didn\u2019t realize I already had one booked",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 159.47,
+    "speaker": "OFFICE_AGENT",
+    "text": "No problem. Would you like to keep your appointment on Tuesday at 9:30 a.m., reschedule it for another time, or cancel it?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 161.44,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019ll keep it. Before we wrap, could you please confirm the appointment details back to me, including the location address and any provider name if it\u2019s assigned?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 189.11,
+    "speaker": "OFFICE_AGENT",
+    "text": "Your appointment is set for Tuesday, August 18th at 9:30 a.m. The clinic address is 1234 Recovery Way, Suite 200, Austin. Is there anything else you'd like to check or update before we finish?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 191.0,
+    "speaker": "PATIENT_BOT",
+    "text": "That sounds right, and thanks for confirming the time and address. I don\u2019t have anything else to update right now, so I\u2019ll see you then. Have a good day.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "elapsed_seconds": 6.14,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 16.09,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 29.23,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, thanks for calling Pivot Point Orthopedics. How can I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 31.54,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Alex Morgan. I\u2019d like to schedule a routine appointment for next week, and I prefer a morning time if possible. Could you share two morning options I can choose from?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 45.01,
+    "speaker": "OFFICE_AGENT",
+    "text": "Alex, can you please provide your date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 45.92,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. It\u2019s April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 60.06,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, I have your name as Alex Morgan and your date of birth as April 12, 1990.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 64.15,
+    "speaker": "OFFICE_AGENT",
+    "text": "Is that correct? If so, please spell your first and last name for me.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 66.42,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. My first name is Alex, spelled A-L-E-X. My last name is Morgan, spelled M-O-R-G-A-N.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 96.36,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Let me know how you'd like to proceed.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 97.96,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, please use the phone number on file. It\u2019s 260-544-6406.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 121.31,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 260-6406 and your date of birth is April 12, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 122.65,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. You have the right phone number and date of birth. Thank you.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 141.23,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'm unable to find your record in our system, so I'll connect you to our patient support team for help. Please stay on the line while I transfer your call. Transferring you now. Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 141.47,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks for",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 146.99,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 148.37,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, okay\u2014thanks for letting me know. I\u2019ll call back later to schedule once support sorts out the record issue. Have a good day.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

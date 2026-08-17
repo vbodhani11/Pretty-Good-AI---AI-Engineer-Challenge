@@ -1,0 +1,122 @@
+[
+  {
+    "elapsed_seconds": 6.56,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 16.59,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyDID AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.87,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Alex Morgan. I\u2019m hoping to schedule an appointment, ideally sometime this week if there\u2019s anything open. I\u2019m in a bit of a rush, but I can be flexible.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 28.92,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in armed for this office turn.",
+    "source_event": "input_audio_buffer.speech_started"
+  },
+  {
+    "elapsed_seconds": 30.93,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in disarmed: office turn ended before the trigger threshold.",
+    "source_event": "input_audio_buffer.speech_stopped"
+  },
+  {
+    "elapsed_seconds": 31.22,
+    "speaker": "OFFICE_AGENT",
+    "text": "Please provide your date of birth.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 31.71,
+    "speaker": "PATIENT_BOT",
+    "text": "April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 37.1,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in armed for this office turn.",
+    "source_event": "input_audio_buffer.speech_started"
+  },
+  {
+    "elapsed_seconds": 39.6,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in triggered: requesting an out-of-turn patient response while the office agent is still speaking.",
+    "source_event": "intentional_barge_in.triggered"
+  },
+  {
+    "elapsed_seconds": 40.37,
+    "speaker": "PATIENT_BOT",
+    "text": "Sorry to jump",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 48.23,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can you please spell your first and last name for me just to make sure I have it right? Your date of birth is April 12th, 1990, correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 50.33,
+    "speaker": "PATIENT_BOT",
+    "text": "Sorry\u2014quick note before you continue. I\u2019m usually available in the mornings, if that helps with scheduling. And yes, my date of birth is April 12, 1990. My name is Alex Morgan\u2014A-L-E",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 69.91,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for confirming your first name is Alex. Could you please spell your last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 70.78,
+    "speaker": "PATIENT_BOT",
+    "text": "Morgan: M-O-R-G-A-N.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 84.96,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you. Just to confirm, your last name is spelled M-O-R-G-A-N, correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 85.98,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Morgan is spelled M-O-R-G-A-N.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 108.36,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 260-544-6406 and your date of birth as April 12, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 110.53,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct\u2014260-544-6406 and April 12, 1990. Could you help me find a morning appointment sometime this week, if anything\u2019s available?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 130.25,
+    "speaker": "OFFICE_AGENT",
+    "text": "Transferring you now. Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 131.91,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, okay. It sounds like I wasn\u2019t able to reach scheduling from there. Thanks anyway. I\u2019ll call back and try again.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

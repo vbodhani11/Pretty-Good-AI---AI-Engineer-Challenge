@@ -1,0 +1,128 @@
+[
+  {
+    "elapsed_seconds": 7.67,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.0,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 20.57,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, I\u2019m Jamie Rivera. I\u2019m a prospective patient, and I just want to check if you accept my commercial insurance plan. I\u2019m not asking for a guarantee, just whether it\u2019s something you work with.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 33.86,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can you please provide your date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 37.73,
+    "speaker": "OFFICE_AGENT",
+    "text": "I needed to look up your information.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 39.31,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. April 12, 1991. If you need anything else to locate me, I can share it, but I\u2019m just calling to see whether the plan is accepted, not to confirm coverage.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 62.21,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your name as Janie Rivera and your date of birth as April 12th, 1991. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 64.08,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. So, with that confirmed, can you tell me if you accept my commercial insurance plan in general? I understand that wouldn\u2019t guarantee coverage for my visit.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 78.99,
+    "speaker": "OFFICE_AGENT",
+    "text": "Let me check if your commercial insurance plan is accepted. One moment.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 81.25,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, I\u2019ll wait a moment while you check, and then we can figure out the next steps together.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 81.25,
+    "speaker": "PATIENT_BOT",
+    "text": "Sounds good. While you check, I just want to be clear I\u2019m only asking if the plan is accepted,",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 101.38,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'll check on your insurance plan now. If you have any other questions, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 102.74,
+    "speaker": "PATIENT_BOT",
+    "text": "Thanks. If you\u2019re not able to confirm coverage ahead of time, what should I bring to the visit so you can verify things when I\u2019m there?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 131.88,
+    "speaker": "OFFICE_AGENT",
+    "text": "Please bring your insurance card and a photo ID to your visit. The front desk can verify your coverage when you arrive. Would you like to try looking up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 133.67,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure, you can try with a phone number. Use 415-555-0187. And just to circle back, I\u2019m really only trying to find out if",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 159.36,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 415-555-0187 and your date of birth as April 12, 1991. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 161.24,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. And just to keep us on the same page, I\u2019m only asking whether the practice accepts my plan in general. I understand that even if it\u2019s accepted, that doesn\u2019t guarantee coverage for my specific visit",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 188.97,
+    "speaker": "OFFICE_AGENT",
+    "text": "Understood. I'll confirm if your insurance plan is accepted in general. If you have the name of your insurance company or plan, please share it. That will help me check more accurately.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 190.98,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, it\u2019s Acme Health, a standard commercial PPO plan. If you can confirm you work with that plan type, that\u2019s helpful. I know that still wouldn\u2019t guarantee my specific visit is covered.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 225.99,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for sharing. Pinnacle Orthopedics does accept most standard commercial PPO plans, including Hackney Health. You'll still want to bring your insurance card and photo ID to your visit so the front desk can verify your specific coverage. If you have more questions or need to schedule, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 227.88,
+    "speaker": "PATIENT_BOT",
+    "text": "Perfect, that\u2019s exactly what I needed. So you accept that kind of plan in general, but coverage still has to be verified with my card and ID at the visit. If for some reason it",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

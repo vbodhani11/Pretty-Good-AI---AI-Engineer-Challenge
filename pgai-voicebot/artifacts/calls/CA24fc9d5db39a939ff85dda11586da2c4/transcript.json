@@ -1,0 +1,122 @@
+[
+  {
+    "elapsed_seconds": 6.45,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 16.42,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.17,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Jordan Lee. I have an appointment tomorrow afternoon, and I need to move it to Friday morning because of a work conflict. Could you help me reschedule that?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 33.49,
+    "speaker": "OFFICE_AGENT",
+    "text": "I see you're calling from the number we have on file. Am I speaking with Alex?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 35.1,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, no, sorry\u2014this is Jordan Lee. I might be calling from a shared line. I\u2019m the one with the appointment tomorrow afternoon that I need to reschedule.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 51.87,
+    "speaker": "OFFICE_AGENT",
+    "text": "No problem, Jordan. Please provide your full date of birth so I can look up your appointment.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 52.58,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. It\u2019s April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 67.37,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, I have your name as Jordan Lee and your date of birth as April 12th, 1990.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 71.62,
+    "speaker": "OFFICE_AGENT",
+    "text": "Is that correct? If so, could you please spell your first and last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 73.27,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. My name is spelled Jordan Lee. First name J-O-R-D-A-N, last name L-E-E.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 99.11,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to help look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know and we can confirm your name and date of birth again.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 100.95,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019m not totally sure which number you have on file, since this might be a shared line. If it\u2019s easier, you can just confirm with my name and date of birth again.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 116.18,
+    "speaker": "OFFICE_AGENT",
+    "text": "No problem. Could you please spell your first and last name for me one more time, along with your date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 118.17,
+    "speaker": "PATIENT_BOT",
+    "text": "Jordan Lee. First name J-O-R-D-A-N. Last name L-E-E. Date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 147.66,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your name as Jordan Lee, date of birth April 12, 1990, and your phone number as 260-544-6406. Is all of that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 149.66,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that looks right. So, could we go ahead and move my appointment tomorrow afternoon to Friday morning? I\u2019ve got a work conflict and really need to shift it.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 167.02,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'm unable to locate your record in our system, so I can't reschedule your appointment right now. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 167.39,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks for trying. I\u2019ll stay",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 171.83,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 172.99,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh\u2014okay then. I guess I\u2019ll need to call back or wait for support to follow up. Thanks anyway.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

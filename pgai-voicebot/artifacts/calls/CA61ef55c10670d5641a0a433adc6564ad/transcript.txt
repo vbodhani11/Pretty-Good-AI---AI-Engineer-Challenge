@@ -1,0 +1,20 @@
+[006.44s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[017.22s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?
+[018.70s] PATIENT_BOT: Hi, this is Jordan Lee. I have an appointment tomorrow afternoon, and I need to move it because of a work conflict. Could we switch it to Friday morning instead?
+[033.87s] OFFICE_AGENT: I see you're calling from the number we have on file. Am I speaking with Alex?
+[034.96s] PATIENT_BOT: Oh, sorry, I’m Jordan Lee, not Alex. I’m calling to reschedule my appointment for Friday morning if possible.
+[050.79s] OFFICE_AGENT: Could you please provide your date of birth? This will help me locate your record.
+[051.33s] PATIENT_BOT: Sure, it’s April 17, 1990.
+[065.52s] OFFICE_AGENT: Just to confirm, I have your name as Jordan Lee and your date of birth as April 17th, 1990.
+[072.21s] OFFICE_AGENT: Is that correct? If so, could you please spell your first and last name for me?
+[073.84s] PATIENT_BOT: Yes, that’s correct. My first name is Jordan, J O R D A N. My last name is Lee, L E E.
+[090.81s] OFFICE_AGENT: Thank you, Jordan Lee. Could you please confirm the phone number you have on file with us? If you're not sure, just let me know.
+[092.30s] PATIENT_BOT: I’m not totally sure which number you have listed, but you can use 555-014-7723 for my file.
+[117.91s] OFFICE_AGENT: I have your phone number as 555-014-7723 and your date of birth as April 17th, 1990. Is that correct?
+[120.38s] PATIENT_BOT: Yes, that’s correct. So, I’d like to move tomorrow afternoon to Friday morning if you have something around 9 or 10. Actually, sorry—closer to 10 would be better. And what
+[147.64s] OFFICE_AGENT: I'm unable to locate your record in our system, so I can't reschedule your appointment right now. I can connect you to our patient support team for help. Would you like me to transfer you?
+[149.90s] PATIENT_BOT: Yes, please transfer me. Before you do, can you tell me what happens to the appointment that’s still scheduled for tomorrow afternoon? I just want to make sure it doesn’t stay booked and cause a conflict.
+[163.17s] OFFICE_AGENT: Thanks for now. Thank you.
+[163.37s] PATIENT_BOT: Thanks.
+[167.96s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[169.41s] PATIENT_BOT: Oh, okay. I didn’t get an answer about the old appointment slot, so I’ll just confirm with patient support that it’s canceled properly. Thanks anyway.

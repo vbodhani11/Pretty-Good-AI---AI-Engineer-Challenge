@@ -1,0 +1,15 @@
+[006.12s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[006.60s] PATIENT_BOT: Hi, this is Alex Morgan. I
+[015.73s] OFFICE_AGENT: Thank you for calling PIP. Hello, how can I help you today?
+[017.54s] PATIENT_BOT: Hi, I’d like to schedule a routine appointment for next week, if possible. I’m flexible, but I’d prefer a morning slot. Could you share two options I can choose from?
+[036.33s] OFFICE_AGENT: I'd be happy to help with that. Before we continue, would you like to create a demo patient profile? Please use a first and last name to get started.
+[037.01s] PATIENT_BOT: Yes, that’s fine. My name is Alex Morgan.
+[059.24s] OFFICE_AGENT: Your patient profile is set up and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[060.97s] PATIENT_BOT: I’d like to book a routine appointment next week, preferably in the morning. Could you give me two morning options to choose from, and then I’ll pick one and confirm the date and time?
+[084.68s] OFFICE_AGENT: Here are two morning options for next week, both on Monday, August 17th. You can choose 10 a.m. with Dr. Zbigniew Lukowski or 10:30 a.m. with Dr. Zbigniew Lukowski.
+[086.39s] OFFICE_AGENT: Which one would you like to book?
+[088.23s] PATIENT_BOT: I’ll take the 10:30 a.m. slot with Dr. Zygmunt Lukowski. Could you please confirm the appointment date and time before we wrap up?
+[118.27s] OFFICE_AGENT: Your appointment is confirmed for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of current medications, and any imaging discs if you have them.
+[120.35s] PATIENT_BOT: Perfect, thanks for confirming. So I’m set for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski. I’ll bring my ID, insurance card, and a current medication list. Appreciate the help
+[152.40s] OFFICE_AGENT: You're all set for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski. Just bring your ID, insurance card, medication list, and any imaging discs you have. Let me know if you need anything else!
+[153.25s] PATIENT_BOT: That’s everything I need. Thanks for your help and I’ll see you then. Have a great day.

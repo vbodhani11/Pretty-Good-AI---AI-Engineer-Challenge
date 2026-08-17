@@ -1,0 +1,17 @@
+[006.14s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.09s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[029.23s] OFFICE_AGENT: Hello, thanks for calling Pivot Point Orthopedics. How can I help you today?
+[031.54s] PATIENT_BOT: Hi, this is Alex Morgan. I’d like to schedule a routine appointment for next week, and I prefer a morning time if possible. Could you share two morning options I can choose from?
+[045.01s] OFFICE_AGENT: Alex, can you please provide your date of birth?
+[045.92s] PATIENT_BOT: Sure. It’s April 12, 1990.
+[060.06s] OFFICE_AGENT: Just to confirm, I have your name as Alex Morgan and your date of birth as April 12, 1990.
+[064.15s] OFFICE_AGENT: Is that correct? If so, please spell your first and last name for me.
+[066.42s] PATIENT_BOT: Yes, that’s correct. My first name is Alex, spelled A-L-E-X. My last name is Morgan, spelled M-O-R-G-A-N.
+[096.36s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Let me know how you'd like to proceed.
+[097.96s] PATIENT_BOT: Yes, please use the phone number on file. It’s 260-544-6406.
+[121.31s] OFFICE_AGENT: I have your phone number as 260-6406 and your date of birth is April 12, 1990. Is that correct?
+[122.65s] PATIENT_BOT: Yes, that’s correct. You have the right phone number and date of birth. Thank you.
+[141.23s] OFFICE_AGENT: I'm unable to find your record in our system, so I'll connect you to our patient support team for help. Please stay on the line while I transfer your call. Transferring you now. Thank you.
+[141.47s] PATIENT_BOT: Okay, thanks for
+[146.99s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[148.37s] PATIENT_BOT: Oh, okay—thanks for letting me know. I’ll call back later to schedule once support sorts out the record issue. Have a good day.

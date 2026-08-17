@@ -1,0 +1,122 @@
+[
+  {
+    "elapsed_seconds": 6.44,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.22,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.7,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Jordan Lee. I have an appointment tomorrow afternoon, and I need to move it because of a work conflict. Could we switch it to Friday morning instead?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 33.87,
+    "speaker": "OFFICE_AGENT",
+    "text": "I see you're calling from the number we have on file. Am I speaking with Alex?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 34.96,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, sorry, I\u2019m Jordan Lee, not Alex. I\u2019m calling to reschedule my appointment for Friday morning if possible.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 50.79,
+    "speaker": "OFFICE_AGENT",
+    "text": "Could you please provide your date of birth? This will help me locate your record.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 51.33,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure, it\u2019s April 17, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 65.52,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, I have your name as Jordan Lee and your date of birth as April 17th, 1990.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 72.21,
+    "speaker": "OFFICE_AGENT",
+    "text": "Is that correct? If so, could you please spell your first and last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 73.84,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. My first name is Jordan, J O R D A N. My last name is Lee, L E E.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 90.81,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you, Jordan Lee. Could you please confirm the phone number you have on file with us? If you're not sure, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 92.3,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019m not totally sure which number you have listed, but you can use 555-014-7723 for my file.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 117.91,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 555-014-7723 and your date of birth as April 17th, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 120.38,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. So, I\u2019d like to move tomorrow afternoon to Friday morning if you have something around 9 or 10. Actually, sorry\u2014closer to 10 would be better. And what",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 147.64,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'm unable to locate your record in our system, so I can't reschedule your appointment right now. I can connect you to our patient support team for help. Would you like me to transfer you?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 149.9,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, please transfer me. Before you do, can you tell me what happens to the appointment that\u2019s still scheduled for tomorrow afternoon? I just want to make sure it doesn\u2019t stay booked and cause a conflict.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 163.17,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for now. Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 163.37,
+    "speaker": "PATIENT_BOT",
+    "text": "Thanks.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 167.96,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 169.41,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, okay. I didn\u2019t get an answer about the old appointment slot, so I\u2019ll just confirm with patient support that it\u2019s canceled properly. Thanks anyway.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

@@ -1,0 +1,19 @@
+[006.53s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.41s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[019.12s] PATIENT_BOT: Hi, this is Alex Morgan. I’m hoping to schedule an appointment, ideally something soon because I’m a bit pressed for time today. Can you help me get something on the books?
+[032.83s] OFFICE_AGENT: Alex, can you please provide your date of birth?
+[033.50s] PATIENT_BOT: Yes, it’s April 12, 1990.
+[043.44s] OFFICE_AGENT: Just to confirm, can you please spell your first and last name for me?
+[050.42s] OFFICE_AGENT: And your date of birth is April 12, 1990, correct?
+[052.52s] PATIENT_BOT: Yes, that date of birth is correct. And my name is Alex Morgan, spelled A-L-E-X M-O-R-G-A-N.
+[070.09s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us.
+[075.81s] OFFICE_AGENT: If you're not sure, just let me know.
+[078.04s] PATIENT_BOT: Yes, the number on file should be 260-544-6406.
+[104.24s] OFFICE_AGENT: I have your phone number as 260-544-6406 and your date of birth is April 12, 1990. Is that correct?
+[107.06s] PATIENT_BOT: Yes, that’s correct. Please confirm you have 260-544-6406 and April 12, 1990, on file.
+[126.22s] OFFICE_AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+[128.14s] PATIENT_BOT: Yes, please connect me to the patient support team. If they can help schedule, that would be great.
+[134.48s] OFFICE_AGENT: Transferring you now, thank you.
+[134.93s] PATIENT_BOT: Thanks.
+[139.97s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[141.19s] PATIENT_BOT: Oh—okay. It sounds like there isn’t a live support person available. I’ll try again later. Thanks anyway.

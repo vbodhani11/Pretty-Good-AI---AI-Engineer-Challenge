@@ -1,0 +1,30 @@
+[007.03s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[020.40s] OFFICE_AGENT: Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[021.69s] SYSTEM: Logical-turn coalescing settled: requesting the single deferred patient response now that the office turn appears to have actually ended.
+[022.99s] SYSTEM: Logical-turn coalescing settled: requesting the single deferred patient response now that the office turn appears to have actually ended.
+[024.27s] SYSTEM: Logical-turn coalescing settled: requesting the single deferred patient response now that the office turn appears to have actually ended.
+[036.39s] OFFICE_AGENT: Welcome to Pitted Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name.
+[042.70s] OFFICE_AGENT: Are you still there?
+[044.86s] PATIENT_BOT: Yes, I’m here. I gave my name as Alex Morgan. I was hoping to hear your location first, and then I’d like to talk about setting up an appointment.
+[060.69s] OFFICE_AGENT: Your patient profile is set up and your date of birth is July 4th, 2000, for demo purposes. How may I help you today?
+[062.88s] PATIENT_BOT: Actually, my date of birth is April 12, 1990. Could you confirm you have April 12, 1990 on the profile? And I was calling to find out where your office is located. Where are you?
+[096.19s] OFFICE_AGENT: I have your date of birth as July 4th, 2000 on your profile, not April 12th, 1990. Our office is called Pivot Point Orthopedics. The address is 220 Affins Way, Nashville. Would you like directions or any other details?
+[098.26s] PATIENT_BOT: Thanks, but I do need to correct that again. My date of birth is April 12, 1990, not July 4, 2000. Could you update that and confirm you have April 12, 1990
+[124.21s] OFFICE_AGENT: I can't update your date of birth directly, but I'll let our clinic support team know you need this corrected. They'll follow up with you as soon as they can. Would you like help with anything else while you're on the line?
+[126.75s] PATIENT_BOT: Okay, thanks for noting that for follow-up. Since I’ve got you, I’d like to schedule an appointment. I’m not sure what availability you have, so maybe the next open slot for a new patient would be great.
+[135.55s] OFFICE_AGENT: Let me finish.
+[137.24s] PATIENT_BOT: Okay, I’ll keep it quick and stick to what you need for booking.
+[137.24s] PATIENT_BOT: Sorry about that—go ahead. I’m listening.
+[160.73s] OFFICE_AGENT: No problem. Before we look at availability, can you tell me the reason for your appointment? For example, is this for a routine visit, a new patient consultation, a follow-up, or something else?
+[162.22s] PATIENT_BOT: A new patient consultation. I’ve got some ongoing knee pain and I’d like to have it evaluated.
+[177.50s] OFFICE_AGENT: Thanks for sharing that. Do you have a specific provider you'd like to see, or are you open to the first available?
+[178.11s] PATIENT_BOT: I’m open to the first available. So whoever has the next opening is fine.
+[195.35s] OFFICE_AGENT: We have openings this week and early next week for a new patient consultation. Do you have a preferred day or time of day?
+[196.82s] PATIENT_BOT: Mornings are best for me. If there’s something this week in the morning, that would be great. If not, early next week in the morning works too.
+[222.85s] OFFICE_AGENT: The soonest morning appointment I see is Tuesday, August 18th at 11:15 a.m. with Judy Hauser. Would you like to book that, or would you like to hear more options?
+[225.17s] PATIENT_BOT: That works for me. Please book the Tuesday, August 18 appointment at 11:15 AM with Judy Hauser. Before we wrap, could you confirm the appointment
+[255.85s] OFFICE_AGENT: You're all set for Tuesday, August 18th at 11:15 a.m. with Doogie Houser at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs if you have them. Is there anything else I can help you with today?
+[257.64s] PATIENT_BOT: That sounds good, thanks for confirming. I have the appointment set for Tuesday, August 18 at 11:15 AM with Judy Hauser at Pivot Point Orthopedics.
+[278.09s] OFFICE_AGENT: Just to confirm, your appointment is with Doogie Houser, not Judy Houser, on Tuesday, August 18th, at 11:15 a.m. at Pivot Point Orthopedics.
+[283.71s] OFFICE_AGENT: Let me know if you need anything else.
+[285.43s] PATIENT_BOT: Actually, you first confirmed it as Judy Hauser, not Doogie Hauser. Could you confirm which is correct? Other than that, I think I’m set.

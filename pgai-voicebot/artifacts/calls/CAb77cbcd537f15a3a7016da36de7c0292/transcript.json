@@ -1,0 +1,128 @@
+[
+  {
+    "elapsed_seconds": 6.03,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 6.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 16.55,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 19.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Taylor Reed. I need to cancel my upcoming appointment, and I also want to make sure nothing is still scheduled after that. Is there a cancellation fee I should know about?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 32.83,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can you please provide your date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 33.82,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. It\u2019s April 12, 1991.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 45.05,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, can you please spell your first and last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 52.98,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your date of birth as April 12th, 1991.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 54.79,
+    "speaker": "PATIENT_BOT",
+    "text": "First name Taylor, T-A-Y-L-O-R. Last name Reed, R-E-E-D.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 70.91,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 80.48,
+    "speaker": "OFFICE_AGENT",
+    "text": "If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 82.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Let\u2019s use the phone number option. The number on file should be 555-013-7782.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 101.68,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 555-013-7782 and your date of birth as April 12, 1991.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 103.58,
+    "speaker": "OFFICE_AGENT",
+    "text": "Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 105.96,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Please go ahead and pull up the appointment, and if there\u2019s any cancellation fee, I\u2019d like to know before you cancel it. After it\u2019s canceled, I\u2019d like explicit confirmation that nothing remains scheduled.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 122.26,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'm unable to find your record in our system, so I can't access your appointments or confirm cancellation fees.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 129.6,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'll connect you to our patient support team for help. Please stay on the line. Transferring you now.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 130.61,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 131.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thank you.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 135.53,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 137.77,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh\u2014okay. Since this is the test line, I\u2019ll stop here. I wasn\u2019t able to get a cancellation or confirmation that nothing is scheduled, so I\u2019ll need to contact the office directly another time. Thanks anyway.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

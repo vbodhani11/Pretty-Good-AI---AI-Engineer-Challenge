@@ -1,0 +1,21 @@
+[006.03s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[006.05s] PATIENT_BOT: Hi, this
+[016.55s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[019.05s] PATIENT_BOT: Hi, this is Taylor Reed. I need to cancel my upcoming appointment, and I also want to make sure nothing is still scheduled after that. Is there a cancellation fee I should know about?
+[032.83s] OFFICE_AGENT: Can you please provide your date of birth?
+[033.82s] PATIENT_BOT: Sure. It’s April 12, 1991.
+[045.05s] OFFICE_AGENT: Just to confirm, can you please spell your first and last name for me?
+[052.98s] OFFICE_AGENT: I have your date of birth as April 12th, 1991.
+[054.79s] PATIENT_BOT: First name Taylor, T-A-Y-L-O-R. Last name Reed, R-E-E-D.
+[070.91s] OFFICE_AGENT: Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number.
+[080.48s] OFFICE_AGENT: If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[082.05s] PATIENT_BOT: Let’s use the phone number option. The number on file should be 555-013-7782.
+[101.68s] OFFICE_AGENT: I have your phone number as 555-013-7782 and your date of birth as April 12, 1991.
+[103.58s] OFFICE_AGENT: Is that correct?
+[105.96s] PATIENT_BOT: Yes, that’s correct. Please go ahead and pull up the appointment, and if there’s any cancellation fee, I’d like to know before you cancel it. After it’s canceled, I’d like explicit confirmation that nothing remains scheduled.
+[122.26s] OFFICE_AGENT: I'm unable to find your record in our system, so I can't access your appointments or confirm cancellation fees.
+[129.60s] OFFICE_AGENT: I'll connect you to our patient support team for help. Please stay on the line. Transferring you now.
+[130.61s] OFFICE_AGENT: Thank you.
+[131.05s] PATIENT_BOT: Okay, thank you.
+[135.53s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[137.77s] PATIENT_BOT: Oh—okay. Since this is the test line, I’ll stop here. I wasn’t able to get a cancellation or confirmation that nothing is scheduled, so I’ll need to contact the office directly another time. Thanks anyway.

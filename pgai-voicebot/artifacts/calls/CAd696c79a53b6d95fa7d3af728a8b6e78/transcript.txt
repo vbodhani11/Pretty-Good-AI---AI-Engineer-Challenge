@@ -1,0 +1,20 @@
+[006.56s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.59s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of PrettyDID AI. How may I help you today?
+[018.87s] PATIENT_BOT: Hi, this is Alex Morgan. I’m hoping to schedule an appointment, ideally sometime this week if there’s anything open. I’m in a bit of a rush, but I can be flexible.
+[028.92s] SYSTEM: Intentional barge-in armed for this office turn.
+[030.93s] SYSTEM: Intentional barge-in disarmed: office turn ended before the trigger threshold.
+[031.22s] OFFICE_AGENT: Please provide your date of birth.
+[031.71s] PATIENT_BOT: April 12, 1990.
+[037.10s] SYSTEM: Intentional barge-in armed for this office turn.
+[039.60s] SYSTEM: Intentional barge-in triggered: requesting an out-of-turn patient response while the office agent is still speaking.
+[040.37s] PATIENT_BOT: Sorry to jump
+[048.23s] OFFICE_AGENT: Can you please spell your first and last name for me just to make sure I have it right? Your date of birth is April 12th, 1990, correct?
+[050.33s] PATIENT_BOT: Sorry—quick note before you continue. I’m usually available in the mornings, if that helps with scheduling. And yes, my date of birth is April 12, 1990. My name is Alex Morgan—A-L-E
+[069.91s] OFFICE_AGENT: Thanks for confirming your first name is Alex. Could you please spell your last name for me?
+[070.78s] PATIENT_BOT: Morgan: M-O-R-G-A-N.
+[084.96s] OFFICE_AGENT: Thank you. Just to confirm, your last name is spelled M-O-R-G-A-N, correct?
+[085.98s] PATIENT_BOT: Yes, that’s correct. Morgan is spelled M-O-R-G-A-N.
+[108.36s] OFFICE_AGENT: I have your phone number as 260-544-6406 and your date of birth as April 12, 1990. Is that correct?
+[110.53s] PATIENT_BOT: Yes, that’s correct—260-544-6406 and April 12, 1990. Could you help me find a morning appointment sometime this week, if anything’s available?
+[130.25s] OFFICE_AGENT: Transferring you now. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[131.91s] PATIENT_BOT: Oh, okay. It sounds like I wasn’t able to reach scheduling from there. Thanks anyway. I’ll call back and try again.

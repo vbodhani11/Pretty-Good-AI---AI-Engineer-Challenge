@@ -1,0 +1,110 @@
+[
+  {
+    "elapsed_seconds": 6.53,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 16.25,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 30.6,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, thanks for calling Pivot Point Orthopedics. How can I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 32.67,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi! I\u2019d like to schedule a routine appointment for next week, preferably in the morning. If possible, could you offer two morning options so I can choose the one that works best?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 52.43,
+    "speaker": "OFFICE_AGENT",
+    "text": "I see you're calling from the number we have on file. Am I speaking with Alex?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 54.0,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, this is Alex Morgan. And just to make sure the right chart is open, my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 73.5,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, you'd like to book a general office visit for routine care next week, is that right?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 75.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s right. A routine general visit next week would be great. Could you share two morning appointment options for me to choose from?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 109.98,
+    "speaker": "OFFICE_AGENT",
+    "text": "You already have a routine office visit scheduled for Monday, August 17th at 10:30 a.m. Since only one appointment of this type can be booked at a time, would you like to keep this appointment, reschedule it, or cancel it? Let me know how you'd like to proceed.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 111.92,
+    "speaker": "PATIENT_BOT",
+    "text": "Thanks for checking that. So it\u2019s Monday, August 17th at 10:30 AM, right? Before I decide, could you offer two other morning options",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 128.83,
+    "speaker": "OFFICE_AGENT",
+    "text": "That's correct. Your appointment is Monday, August 17th at 10:30 a.m. Would you like to keep this appointment or do you want to reschedule or cancel it?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 131.22,
+    "speaker": "PATIENT_BOT",
+    "text": "Got it, thanks for confirming it\u2019s Monday, August 17th at 10:30 AM. I\u2019d like to reschedule, but I need two morning options to choose from. Could you share two available morning times next week,",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 161.15,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have two morning options for you: The first is Tuesday, August 18th at 9:30 a.m. The second is Tuesday, August 18th at 10 a.m. Would you like to choose one of these to reschedule your appointment?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 163.28,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019ll take the first option, Tuesday, August 18th at 9:30 AM. Could you please confirm that the appointment is now rescheduled to Tuesday, August 18th at 9:30 AM before we wrap up",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 182.45,
+    "speaker": "OFFICE_AGENT",
+    "text": "Before I reschedule, can you tell me the reason you need to move your appointment?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 184.89,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. I have a conflict that morning and won\u2019t be able to make the 10:30 time. Once it\u2019s updated, could you please confirm it\u2019s rescheduled to Tuesday, August 18th at 9:30 AM?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 212.42,
+    "speaker": "OFFICE_AGENT",
+    "text": "Your appointment is now rescheduled for Tuesday, August 18th at 9:30 a.m. Would you like me to send you a text message with these details?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 214.35,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, please send a text with the details. And just to confirm one last time, it\u2019s Tuesday, August 18th at 9:30 AM. Thank you!",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

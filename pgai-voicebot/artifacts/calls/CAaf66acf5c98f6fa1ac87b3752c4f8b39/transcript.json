@@ -1,0 +1,68 @@
+[
+  {
+    "elapsed_seconds": 6.44,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 15.24,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.32,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Morgan Chen. I\u2019m a new patient trying to figure out when and where to come in. Could you tell me your office hours and the location?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 49.99,
+    "speaker": "OFFICE_AGENT",
+    "text": "Our clinic is open Monday through Friday, with hours from 9 a.m. to 4 p.m. most days, 12 p.m. to 7 p.m. on Wednesdays, and 9 a.m. to 12 p.m. on Fridays. We're located at 1234 Recovery Way, Suite 200, Austin. Would you like help scheduling your first appointment?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 51.27,
+    "speaker": "PATIENT_BOT",
+    "text": "Could you repeat the address for me once, just to make sure I have it right? And also, do you ever see patients on Saturday mornings?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 76.73,
+    "speaker": "OFFICE_AGENT",
+    "text": "The address is 1234 Recovery Way, Suite 200, Austin. We do not see patients on Saturdays; our clinic is open Monday through Friday only. Would you like to schedule your first visit?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 78.86,
+    "speaker": "PATIENT_BOT",
+    "text": "Thanks, that clears it up. Since you\u2019re Monday through Friday only, I\u2019ll look at a weekday option instead. I\u2019m not ready to schedule just yet, but that address and the hours you shared are what I needed.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 99.59,
+    "speaker": "OFFICE_AGENT",
+    "text": "The address is 1234 Recovery Way, Suite 200, Austin. If you have any other questions or need help when you're ready to book, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 101.86,
+    "speaker": "PATIENT_BOT",
+    "text": "Perfect, thank you. I have 1234 Recovery Way, Suite 200, Austin, and I understand you\u2019re open weekdays only. I\u2019ll call back when I\u2019m ready to book. Have a good day!",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 118.01,
+    "speaker": "OFFICE_AGENT",
+    "text": "Sounds good. We look forward to helping you when you're ready. Have a great day!",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 118.59,
+    "speaker": "PATIENT_BOT",
+    "text": "You too, thanks again. Goodbye.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

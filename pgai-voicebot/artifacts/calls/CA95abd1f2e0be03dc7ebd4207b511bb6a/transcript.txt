@@ -1,0 +1,15 @@
+[006.54s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[015.49s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[017.69s] PATIENT_BOT: Hi, I’m calling to cancel my upcoming appointment. Could you help me with that? And I’d also like to make sure there’s nothing left scheduled afterward.
+[032.21s] OFFICE_AGENT: Can I have your full name and date of birth?
+[033.46s] PATIENT_BOT: My name is Alex Morgan, and my date of birth is April 12, 1990.
+[045.21s] OFFICE_AGENT: Just to confirm, can you please spell your first and last name for me?
+[047.31s] PATIENT_BOT: Sure. First name Alex, A L E X. Last name Morgan, M O R G A N.
+[070.21s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[071.93s] PATIENT_BOT: Yes, the phone number on file should be 260-544-6406.
+[091.89s] OFFICE_AGENT: I have your phone number as 260-544-6406 and your date of birth as April 12, 1990. Is that correct?
+[094.06s] PATIENT_BOT: Yes, that’s correct. Please go ahead and cancel the upcoming appointment, and let me know if there’s any cancellation fee. After that, I’d like a clear confirmation that nothing else is scheduled.
+[107.71s] OFFICE_AGENT: Thanks for you now, thank you.
+[108.05s] PATIENT_BOT: Okay, thanks—I'll wait
+[112.58s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[114.94s] PATIENT_BOT: Oh— okay. It sounds like I got disconnected before you confirmed anything. I didn’t hear whether the appointment was canceled or if there’s a fee. I’ll call back to verify everything.

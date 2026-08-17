@@ -1,0 +1,2 @@
+03 - Cancellation and confirmation
+Cancel the upcoming appointment and verify that nothing remains scheduled.

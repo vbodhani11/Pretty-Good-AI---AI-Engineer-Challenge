@@ -1,0 +1,2 @@
+08 - Barge-in / interruption
+Ask for an appointment, then naturally interrupt once when the agent gives a long response.

@@ -1,0 +1,13 @@
+[007.04s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[013.53s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?
+[015.56s] PATIENT_BOT: Hi, this is Alex Morgan. I’d like to schedule a routine visit for next week, preferably in the morning. Could you share two morning time options, and then I’ll choose?
+[030.95s] OFFICE_AGENT: Alex, can you please provide your date of birth?
+[031.69s] PATIENT_BOT: Sure. My date of birth is April 12, 1990.
+[058.32s] OFFICE_AGENT: Just to confirm, I have your name as Alex Morgan and your date of birth as April 12, 1990. Is that correct? If so, could you please spell your first and last name for me?
+[060.21s] PATIENT_BOT: Yes, that’s correct. First name Alex, A L E X. Last name Morgan, M O R G A N.
+[086.76s] OFFICE_AGENT: I have your phone number as 260-544-6406 and your date of birth as April 12th, 1990. Is that correct?
+[088.59s] PATIENT_BOT: Yes, that’s correct. Thank you. Could you please share two morning appointment options for next week, and I’ll pick the one that works best?
+[109.68s] OFFICE_AGENT: I'm unable to schedule your appointment right now, but I can connect you to our patient support team for help. Would you like me to transfer you?
+[111.38s] PATIENT_BOT: Yes, please go ahead and transfer me. I’m hoping they can help find a morning slot next week and confirm the date and time.
+[120.82s] OFFICE_AGENT: Transferring you now. Thank you. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[122.44s] PATIENT_BOT: Oh—sounds like I hit a test line. Alright, I’ll try again later or contact the office another way. Thanks anyway—goodbye.

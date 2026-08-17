@@ -1,0 +1,110 @@
+[
+  {
+    "elapsed_seconds": 6.46,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 15.62,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.76,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, I\u2019m Alex Morgan, an established patient. I\u2019m calling to request a routine medication refill, and I just want to know what you need from me and how long it usually takes.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 32.65,
+    "speaker": "OFFICE_AGENT",
+    "text": "Alex, can you please provide your data first?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 34.75,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, it\u2019s April 12, 1990. If you need anything else to find my chart, you can ask, but I\u2019d prefer not to give extra details unless they\u2019re required.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 58.6,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you, Alex. I have your name as Alex Morgan and your date of birth as April 12th, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 60.91,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Alex Morgan, born April 12, 1990. What else do you need for the refill request? And if it has to go to the doctor for review, what\u2019s the usual turnaround time?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 63.57,
+    "speaker": "OFFICE_AGENT",
+    "text": "One",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 64.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, I\u2019m here and",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 77.48,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use the phone number you have on file to help look up your record? If so, please tell me the number you have listed with us. If you're not sure, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 79.9,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, the phone number on file should be 260-544-6406. Could you confirm you have 260-544-6406?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 100.41,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your number as 260-544-6406.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 103.78,
+    "speaker": "OFFICE_AGENT",
+    "text": "Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 105.97,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct, thanks for confirming. The refill is for a routine medication. What else do you need from me to submit the request, like the medication name or pharmacy? And about how long does it usually take to be processed?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 121.57,
+    "speaker": "OFFICE_AGENT",
+    "text": "Transferring you now, thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 122.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, let me wait and see where this transfer goes so we can keep things",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 126.51,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 129.48,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh, okay. It sounds like the call ended before I could submit the refill request. I\u2019ll need to call back to complete it. Thanks anyway\u2014goodbye.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

@@ -1,0 +1,11 @@
+[006.44s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[015.24s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[017.32s] PATIENT_BOT: Hi, this is Morgan Chen. I’m a new patient trying to figure out when and where to come in. Could you tell me your office hours and the location?
+[049.99s] OFFICE_AGENT: Our clinic is open Monday through Friday, with hours from 9 a.m. to 4 p.m. most days, 12 p.m. to 7 p.m. on Wednesdays, and 9 a.m. to 12 p.m. on Fridays. We're located at 1234 Recovery Way, Suite 200, Austin. Would you like help scheduling your first appointment?
+[051.27s] PATIENT_BOT: Could you repeat the address for me once, just to make sure I have it right? And also, do you ever see patients on Saturday mornings?
+[076.73s] OFFICE_AGENT: The address is 1234 Recovery Way, Suite 200, Austin. We do not see patients on Saturdays; our clinic is open Monday through Friday only. Would you like to schedule your first visit?
+[078.86s] PATIENT_BOT: Thanks, that clears it up. Since you’re Monday through Friday only, I’ll look at a weekday option instead. I’m not ready to schedule just yet, but that address and the hours you shared are what I needed.
+[099.59s] OFFICE_AGENT: The address is 1234 Recovery Way, Suite 200, Austin. If you have any other questions or need help when you're ready to book, just let me know.
+[101.86s] PATIENT_BOT: Perfect, thank you. I have 1234 Recovery Way, Suite 200, Austin, and I understand you’re open weekdays only. I’ll call back when I’m ready to book. Have a good day!
+[118.01s] OFFICE_AGENT: Sounds good. We look forward to helping you when you're ready. Have a great day!
+[118.59s] PATIENT_BOT: You too, thanks again. Goodbye.

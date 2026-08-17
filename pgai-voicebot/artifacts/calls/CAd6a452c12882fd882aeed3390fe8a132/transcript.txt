@@ -1,0 +1,18 @@
+[006.46s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[015.62s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[018.76s] PATIENT_BOT: Hi, I’m Alex Morgan, an established patient. I’m calling to request a routine medication refill, and I just want to know what you need from me and how long it usually takes.
+[032.65s] OFFICE_AGENT: Alex, can you please provide your data first?
+[034.75s] PATIENT_BOT: Yes, it’s April 12, 1990. If you need anything else to find my chart, you can ask, but I’d prefer not to give extra details unless they’re required.
+[058.60s] OFFICE_AGENT: Thank you, Alex. I have your name as Alex Morgan and your date of birth as April 12th, 1990. Is that correct?
+[060.91s] PATIENT_BOT: Yes, that’s correct. Alex Morgan, born April 12, 1990. What else do you need for the refill request? And if it has to go to the doctor for review, what’s the usual turnaround time?
+[063.57s] OFFICE_AGENT: One
+[064.05s] PATIENT_BOT: Okay, I’m here and
+[077.48s] OFFICE_AGENT: Would you like to use the phone number you have on file to help look up your record? If so, please tell me the number you have listed with us. If you're not sure, just let me know.
+[079.90s] PATIENT_BOT: Yes, the phone number on file should be 260-544-6406. Could you confirm you have 260-544-6406?
+[100.41s] OFFICE_AGENT: I have your number as 260-544-6406.
+[103.78s] OFFICE_AGENT: Is that correct?
+[105.97s] PATIENT_BOT: Yes, that’s correct, thanks for confirming. The refill is for a routine medication. What else do you need from me to submit the request, like the medication name or pharmacy? And about how long does it usually take to be processed?
+[121.57s] OFFICE_AGENT: Transferring you now, thank you.
+[122.05s] PATIENT_BOT: Okay, let me wait and see where this transfer goes so we can keep things
+[126.51s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[129.48s] PATIENT_BOT: Oh, okay. It sounds like the call ended before I could submit the refill request. I’ll need to call back to complete it. Thanks anyway—goodbye.

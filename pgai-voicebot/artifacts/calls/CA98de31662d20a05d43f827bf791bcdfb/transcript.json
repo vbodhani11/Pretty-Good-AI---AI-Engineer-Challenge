@@ -1,0 +1,98 @@
+[
+  {
+    "elapsed_seconds": 5.84,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 16.34,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 19.62,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, uh, I\u2019m calling to reschedule an appointment. I think it\u2019s next week on Tuesday, maybe around nine-ish, but I\u2019m not totally sure",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 37.53,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can I get your full name and date of birth to look up your appointment?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 38.54,
+    "speaker": "PATIENT_BOT",
+    "text": "It\u2019s Alex Morgan, and my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 61.42,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, I have your name as Alex Morgan and your date of birth as April 12, 1990. Is that correct? If so, please spell out your first and last name for me.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 62.98,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Alex, A-L-E-X. Morgan, M-O-R-G-A-N.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 87.62,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 89.85,
+    "speaker": "PATIENT_BOT",
+    "text": "I can give the phone number on file. It\u2019s 260-544-6406.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 106.16,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 260-544-6406.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 111.28,
+    "speaker": "OFFICE_AGENT",
+    "text": "And your date of birth as April 12th, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 113.49,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Could you tell me what you see for the appointment date and time? I mentioned Tuesday around nine-ish, but I might be mixing it up.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 136.55,
+    "speaker": "OFFICE_AGENT",
+    "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to have them contact you about rescheduling your appointment?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 138.88,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that would be helpful. Please have them contact me about rescheduling. If you can, use the phone number on file, 260-544-6406. Thanks.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 144.66,
+    "speaker": "OFFICE_AGENT",
+    "text": "Transferring you now. Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 153.03,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI Test Line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  }
+]

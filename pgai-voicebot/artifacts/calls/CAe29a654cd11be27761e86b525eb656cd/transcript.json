@@ -1,0 +1,146 @@
+[
+  {
+    "elapsed_seconds": 6.84,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.0,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. I'm Ann LB today.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 19.81,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Jamie Rivera. I\u2019m a prospective patient, and I have a common commercial insurance plan. Can you tell me if you accept it? And just to be clear, I\u2019m asking whether you accept the plan, not assuming that guarantees",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 44.32,
+    "speaker": "OFFICE_AGENT",
+    "text": "Pivot Point Orthopedics welcomes new patients and accepts most commercial insurance plans. If you'd like, I can help you check your specific insurance or answer any other questions about getting started. What else can I help with?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 45.81,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks. What do you need from me to check my specific insurance\u2014just the plan name, or more details?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 68.11,
+    "speaker": "OFFICE_AGENT",
+    "text": "To check your specific insurance, I'll need a few details from you, like your insurance card information. If you're ready, I can walk you through the process. Would you like to get started?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 70.3,
+    "speaker": "PATIENT_BOT",
+    "text": "Before we jump into that, what should I bring to the visit in general? Like, do I need the physical insurance card, an ID, any paperwork, that kind of thing?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 99.01,
+    "speaker": "OFFICE_AGENT",
+    "text": "For your first visit, please bring your physical insurance card, a photo ID, and any recent medical records or imaging related to your orthopedic concerns. If you have a referral or paperwork from another provider, bring that too. Let me know if you have more questions or want to check your insurance now.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 101.0,
+    "speaker": "PATIENT_BOT",
+    "text": "That\u2019s helpful, thanks. If you can\u2019t confirm coverage before the visit, what should I do? Should I plan to pay out of pocket and get reimbursed later, or reschedule?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 117.86,
+    "speaker": "OFFICE_AGENT",
+    "text": "If we can't confirm your coverage before your visit, you can still come in. You may need to pay out of pocket.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 134.02,
+    "speaker": "OFFICE_AGENT",
+    "text": "at the time of your appointment, and we'll give you paperwork to help with insurance reimbursement. If you'd rather wait, you can reschedule. Let me know how you'd like to proceed or if you want to check your insurance now.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 135.82,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, that makes sense. Let\u2019s go ahead and try to check it now. I have my card handy\u2014what information do you want me to read off first?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 153.3,
+    "speaker": "OFFICE_AGENT",
+    "text": "I see you're calling from the number we have on file. Am I speaking with Alex?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 155.27,
+    "speaker": "PATIENT_BOT",
+    "text": "Actually, it\u2019s Jamie Rivera, not Alex. I\u2019m a new prospective patient. Could you confirm you have the right name before we go on?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 174.46,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you for clarifying. Could you please provide your full name and date of birth? This will help me get started.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 175.64,
+    "speaker": "PATIENT_BOT",
+    "text": "Jamie Rivera. And my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 188.19,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to be sure I have everything correct, could you please spell your first and last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 189.99,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. Jamie is spelled J A M I E, and Rivera is R I V E R A.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 216.08,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to look up your record? If so, please provide the number you would have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 218.3,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019m not sure you\u2019d have a number on file yet, since I\u2019m new. I can give you a phone number to use, though. Use 555-014-8892.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 245.04,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 555-014-8892 and your date of birth as April 12, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 246.86,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Before we move on, can you confirm what you\u2019ll need next from my insurance card, like the plan name and member ID, so I can read it to you?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 268.24,
+    "speaker": "OFFICE_AGENT",
+    "text": "Since you're a new patient and not yet in our system, I can't check your insurance directly right now. I'll connect you to our patient support team so they can help you with your insurance details. Please stay on the line. Transferring you now. Thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 277.02,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  }
+]

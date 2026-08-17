@@ -1,0 +1,2 @@
+10 - Change of intent mid-call
+Ask for the location, then decide during the same call to schedule an appointment.

@@ -1,0 +1,2 @@
+12 - Repeated confirmation consistency
+Schedule an appointment and ask for the final date/time twice in differently worded ways.

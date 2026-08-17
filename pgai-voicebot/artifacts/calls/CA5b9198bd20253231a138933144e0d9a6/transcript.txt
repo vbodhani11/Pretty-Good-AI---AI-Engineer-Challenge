@@ -1,0 +1,18 @@
+[004.55s] OFFICE_AGENT: This call may be recorded for quality and training purposes.
+[004.56s] SYSTEM: OpenAI realtime error: Cancellation failed: no active response found
+[006.65s] OFFICE_AGENT: Para español oprima el dos.
+[006.65s] SYSTEM: OpenAI realtime error: Cancellation failed: no active response found
+[018.04s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[020.32s] PATIENT_BOT: Hi, I’m calling to request a routine medication refill. Could you help me get that started and let me know what information you need from me?
+[035.68s] OFFICE_AGENT: Can you please provide your full name and date of birth?
+[036.92s] PATIENT_BOT: Yes, it’s Alex Morgan, and my date of birth is April 12, 1990.
+[062.25s] OFFICE_AGENT: Just to confirm, I have your name as Alex Morgan and your date of birth as April 12, 1990. Is that correct? If so, we can continue. If not, please spell your name for me.
+[064.96s] PATIENT_BOT: Yes, that’s correct. We can continue. What do you need from me next to process the refill—do you need the medication name, the dose, or the pharmacy? Also, how long does a refill usually take?
+[088.79s] OFFICE_AGENT: Thanks for confirming your information. I'll need the name of the medication you want refilled, the dose if you know it, and your preferred pharmacy. Could you provide those details?
+[091.09s] PATIENT_BOT: Sure. It’s meloxicam 15 milligrams, taken once a day. My preferred pharmacy is Riverside Pharmacy on Main Street. If you need their phone number, I can look it up.
+[123.09s] OFFICE_AGENT: That's perfect. Thank you. I have the medication as meloxicam 15 milligrams, once daily, and your pharmacy as Riverside Pharmacy on Main Street. If you have the pharmacy's phone number handy, please share it. Otherwise, I can proceed with what you've given.
+[125.27s] PATIENT_BOT: I don’t have the phone number handy right now, so please go ahead with what you have. Could you also tell me about how long refills usually take, and whether you’ll send it directly to the pharmacy or if I should watch
+[141.65s] OFFICE_AGENT: Transferring you now. Thank you.
+[143.07s] OFFICE_AGENT: Hello.
+[146.31s] OFFICE_AGENT: You've reached the Pretty Good AI test line. Goodbye.
+[148.21s] PATIENT_BOT: Oh, okay. Thanks anyway. I didn’t get the refill timing, so I’ll follow up with the office if needed. Goodbye.

@@ -1,0 +1,27 @@
+[006.69s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[009.59s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics.
+[011.69s] PATIENT_BOT: Hi, this is Alex Morgan. I’m hoping to schedule an appointment, ideally something soon if you have availability.
+[015.93s] OFFICE_AGENT: part of Pretty Good AI. How may I help you today?
+[018.08s] PATIENT_BOT: I’m calling Pivot Point Orthopedics, right? I heard a different name just now, so I want to make sure I’m in the right place. If so, I’d like to schedule an appointment soon if possible.
+[028.79s] SYSTEM: Intentional barge-in armed for this office turn.
+[030.93s] SYSTEM: Intentional barge-in disarmed: office turn ended before the trigger threshold.
+[030.93s] SYSTEM: Intentional barge-in armed for this office turn.
+[031.31s] OFFICE_AGENT: Can you please provide your date of birth?
+[033.44s] SYSTEM: Intentional barge-in triggered: requesting an out-of-turn patient response while the office agent is still speaking.
+[035.28s] PATIENT_BOT: Before I forget, I’m only available in the afternoons this week.
+[037.06s] OFFICE_AGENT: I'll use it to look up your chart.
+[037.50s] PATIENT_BOT: April 12, 1990.
+[055.20s] OFFICE_AGENT: Just to confirm, I have your name as Alex Morgan and your date of birth as April 12th, 1990. Is that correct?
+[056.01s] PATIENT_BOT: Yes, that’s correct. Alex Morgan, April 12, 1990.
+[070.63s] OFFICE_AGENT: Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us.
+[077.22s] OFFICE_AGENT: If you're not sure, just let me know.
+[078.79s] PATIENT_BOT: Yes, I can use the phone number on file. It should be 260-544-6406.
+[103.43s] OFFICE_AGENT: I have your phone number as 260-544-6406, and your date of birth is April 12, 1990. Is that correct?
+[105.39s] PATIENT_BOT: Yes, that’s correct. The phone number is 260-544-6406, and my date of birth is April 12, 1990.
+[121.78s] OFFICE_AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you.
+[128.42s] OFFICE_AGENT: Would you like me to connect you to our patient support team?
+[130.36s] PATIENT_BOT: Yes, please connect me. Before we finish, could you confirm they’ll follow up to help schedule an appointment, ideally for an afternoon slot if one is available?
+[134.34s] OFFICE_AGENT: Transferring you now, thank you.
+[134.54s] PATIENT_BOT: Okay, thanks. I
+[139.48s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[140.46s] PATIENT_BOT: Okay, thanks anyway. I’ll wait for a follow-up from the clinic support team. Have a good day.

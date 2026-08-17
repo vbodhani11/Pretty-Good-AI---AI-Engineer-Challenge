@@ -1,0 +1,22 @@
+[006.46s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[009.11s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics.
+[010.39s] PATIENT_BOT: Hi, this is Alex Morgan. I have an appointment tomorrow afternoon,
+[010.83s] OFFICE_AGENT: Part of Pretty Good AI.
+[016.23s] OFFICE_AGENT: How may I help you today?
+[018.13s] PATIENT_BOT: Hi, I’m Alex Morgan. I have an appointment tomorrow afternoon, and I need to move it to Friday morning because of a work conflict. Could you help me reschedule it?
+[030.48s] OFFICE_AGENT: Could you please provide your date of birth?
+[031.30s] PATIENT_BOT: Yes, it’s April 12, 1990.
+[041.90s] OFFICE_AGENT: Just to confirm, could you please spell your first and last name for me?
+[049.34s] OFFICE_AGENT: I have your date of birth as April 12, 1990.
+[050.88s] PATIENT_BOT: First name Alex, A-L-E-X. Last name Morgan, M-O-R-G-A-N.
+[073.27s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[074.46s] PATIENT_BOT: Yes, the phone number on file should be 260-544-6406.
+[090.16s] OFFICE_AGENT: I have your phone number as 260-544-
+[098.21s] OFFICE_AGENT: 6406, and your date of birth is April 12th, 1990. Is that correct?
+[100.83s] PATIENT_BOT: Just to be sure, the full number on file should be 260-544-6406. Could you confirm you have 260
+[119.18s] OFFICE_AGENT: I'm unable to find your record in our system. I can connect you to our patient support team for help. Would you like me to transfer you now?
+[121.37s] PATIENT_BOT: Yes, please transfer me. If they do find my appointment, I’d like to move it to Friday morning, and I’d also like to know what happens to the old slot so I’m not double-booked.
+[135.15s] OFFICE_AGENT: Transferring you now. Thank you.
+[135.69s] PATIENT_BOT: Thank you. I’ll hold for
+[140.25s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI Test line. Goodbye.
+[141.79s] PATIENT_BOT: Oh—okay then. Goodbye. I guess I’ll need to call the office back later to actually reschedule.

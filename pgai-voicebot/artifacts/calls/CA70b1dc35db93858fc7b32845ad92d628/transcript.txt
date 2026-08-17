@@ -1,0 +1,21 @@
+[007.67s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[018.00s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[020.57s] PATIENT_BOT: Hi, I’m Jamie Rivera. I’m a prospective patient, and I just want to check if you accept my commercial insurance plan. I’m not asking for a guarantee, just whether it’s something you work with.
+[033.86s] OFFICE_AGENT: Can you please provide your date of birth?
+[037.73s] OFFICE_AGENT: I needed to look up your information.
+[039.31s] PATIENT_BOT: Sure. April 12, 1991. If you need anything else to locate me, I can share it, but I’m just calling to see whether the plan is accepted, not to confirm coverage.
+[062.21s] OFFICE_AGENT: I have your name as Janie Rivera and your date of birth as April 12th, 1991. Is that correct?
+[064.08s] PATIENT_BOT: Yes, that’s correct. So, with that confirmed, can you tell me if you accept my commercial insurance plan in general? I understand that wouldn’t guarantee coverage for my visit.
+[078.99s] OFFICE_AGENT: Let me check if your commercial insurance plan is accepted. One moment.
+[081.25s] PATIENT_BOT: Okay, I’ll wait a moment while you check, and then we can figure out the next steps together.
+[081.25s] PATIENT_BOT: Sounds good. While you check, I just want to be clear I’m only asking if the plan is accepted,
+[101.38s] OFFICE_AGENT: I'll check on your insurance plan now. If you have any other questions, just let me know.
+[102.74s] PATIENT_BOT: Thanks. If you’re not able to confirm coverage ahead of time, what should I bring to the visit so you can verify things when I’m there?
+[131.88s] OFFICE_AGENT: Please bring your insurance card and a photo ID to your visit. The front desk can verify your coverage when you arrive. Would you like to try looking up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again.
+[133.67s] PATIENT_BOT: Sure, you can try with a phone number. Use 415-555-0187. And just to circle back, I’m really only trying to find out if
+[159.36s] OFFICE_AGENT: I have your phone number as 415-555-0187 and your date of birth as April 12, 1991. Is that correct?
+[161.24s] PATIENT_BOT: Yes, that’s correct. And just to keep us on the same page, I’m only asking whether the practice accepts my plan in general. I understand that even if it’s accepted, that doesn’t guarantee coverage for my specific visit
+[188.97s] OFFICE_AGENT: Understood. I'll confirm if your insurance plan is accepted in general. If you have the name of your insurance company or plan, please share it. That will help me check more accurately.
+[190.98s] PATIENT_BOT: Yes, it’s Acme Health, a standard commercial PPO plan. If you can confirm you work with that plan type, that’s helpful. I know that still wouldn’t guarantee my specific visit is covered.
+[225.99s] OFFICE_AGENT: Thanks for sharing. Pinnacle Orthopedics does accept most standard commercial PPO plans, including Hackney Health. You'll still want to bring your insurance card and photo ID to your visit so the front desk can verify your specific coverage. If you have more questions or need to schedule, just let me know.
+[227.88s] PATIENT_BOT: Perfect, that’s exactly what I needed. So you accept that kind of plan in general, but coverage still has to be verified with my card and ID at the visit. If for some reason it

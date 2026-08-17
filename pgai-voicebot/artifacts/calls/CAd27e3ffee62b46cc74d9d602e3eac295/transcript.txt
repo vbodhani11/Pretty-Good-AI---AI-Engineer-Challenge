@@ -1,0 +1,15 @@
+[006.09s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[015.83s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[018.16s] PATIENT_BOT: Hi, I’m Alex Morgan. I’d like to schedule a routine visit for next week, and I prefer a morning appointment if possible. Could you please share a couple of options I can choose from?
+[031.44s] OFFICE_AGENT: Can you please provide your date of birth?
+[032.97s] PATIENT_BOT: Sure. My date of birth is January 14, 1990.
+[052.75s] OFFICE_AGENT: Just to confirm, can you please spell your first and last name for me? I have your date of birth as January 14th, 1990. Is that correct?
+[054.72s] PATIENT_BOT: Yes, that’s correct. My first name is Alex, spelled A L E X. My last name is Morgan, spelled M O R G A N.
+[081.74s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[082.96s] PATIENT_BOT: I’m not totally sure which number you have on file. Please go ahead and confirm with my name and date of birth instead.
+[112.67s] OFFICE_AGENT: No problem. To confirm, I have your first name as Alex, spelled A-L-E-X, your last name as Morgan, spelled M-O-R-G-A-N, and your date of birth as January 14th, 1990. Is all of that correct?
+[114.41s] PATIENT_BOT: Yes, that’s all correct. Thanks for checking. And when you’re ready, could you share two morning appointment options for next week so I can pick one?
+[127.45s] OFFICE_AGENT: Okay, it's ringing now. Thank you.
+[127.73s] PATIENT_BOT: Okay, thanks.
+[133.50s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[135.49s] PATIENT_BOT: Oh, looks like the line disconnected before we could finish scheduling. If you call back, I’m happy to pick up again and choose from two morning options and confirm the date and time.

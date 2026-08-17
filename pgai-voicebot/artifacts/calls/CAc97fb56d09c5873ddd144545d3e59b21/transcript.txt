@@ -1,0 +1,18 @@
+[006.53s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.25s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?
+[030.60s] OFFICE_AGENT: Hello, thanks for calling Pivot Point Orthopedics. How can I help you today?
+[032.67s] PATIENT_BOT: Hi! I’d like to schedule a routine appointment for next week, preferably in the morning. If possible, could you offer two morning options so I can choose the one that works best?
+[052.43s] OFFICE_AGENT: I see you're calling from the number we have on file. Am I speaking with Alex?
+[054.00s] PATIENT_BOT: Yes, this is Alex Morgan. And just to make sure the right chart is open, my date of birth is April 12, 1990.
+[073.50s] OFFICE_AGENT: Just to confirm, you'd like to book a general office visit for routine care next week, is that right?
+[075.05s] PATIENT_BOT: Yes, that’s right. A routine general visit next week would be great. Could you share two morning appointment options for me to choose from?
+[109.98s] OFFICE_AGENT: You already have a routine office visit scheduled for Monday, August 17th at 10:30 a.m. Since only one appointment of this type can be booked at a time, would you like to keep this appointment, reschedule it, or cancel it? Let me know how you'd like to proceed.
+[111.92s] PATIENT_BOT: Thanks for checking that. So it’s Monday, August 17th at 10:30 AM, right? Before I decide, could you offer two other morning options
+[128.83s] OFFICE_AGENT: That's correct. Your appointment is Monday, August 17th at 10:30 a.m. Would you like to keep this appointment or do you want to reschedule or cancel it?
+[131.22s] PATIENT_BOT: Got it, thanks for confirming it’s Monday, August 17th at 10:30 AM. I’d like to reschedule, but I need two morning options to choose from. Could you share two available morning times next week,
+[161.15s] OFFICE_AGENT: I have two morning options for you: The first is Tuesday, August 18th at 9:30 a.m. The second is Tuesday, August 18th at 10 a.m. Would you like to choose one of these to reschedule your appointment?
+[163.28s] PATIENT_BOT: I’ll take the first option, Tuesday, August 18th at 9:30 AM. Could you please confirm that the appointment is now rescheduled to Tuesday, August 18th at 9:30 AM before we wrap up
+[182.45s] OFFICE_AGENT: Before I reschedule, can you tell me the reason you need to move your appointment?
+[184.89s] PATIENT_BOT: Sure. I have a conflict that morning and won’t be able to make the 10:30 time. Once it’s updated, could you please confirm it’s rescheduled to Tuesday, August 18th at 9:30 AM?
+[212.42s] OFFICE_AGENT: Your appointment is now rescheduled for Tuesday, August 18th at 9:30 a.m. Would you like me to send you a text message with these details?
+[214.35s] PATIENT_BOT: Yes, please send a text with the details. And just to confirm one last time, it’s Tuesday, August 18th at 9:30 AM. Thank you!

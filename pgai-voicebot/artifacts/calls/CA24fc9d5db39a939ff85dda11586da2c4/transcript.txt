@@ -1,0 +1,20 @@
+[006.45s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.42s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[018.17s] PATIENT_BOT: Hi, this is Jordan Lee. I have an appointment tomorrow afternoon, and I need to move it to Friday morning because of a work conflict. Could you help me reschedule that?
+[033.49s] OFFICE_AGENT: I see you're calling from the number we have on file. Am I speaking with Alex?
+[035.10s] PATIENT_BOT: Oh, no, sorry—this is Jordan Lee. I might be calling from a shared line. I’m the one with the appointment tomorrow afternoon that I need to reschedule.
+[051.87s] OFFICE_AGENT: No problem, Jordan. Please provide your full date of birth so I can look up your appointment.
+[052.58s] PATIENT_BOT: Sure. It’s April 12, 1990.
+[067.37s] OFFICE_AGENT: Just to confirm, I have your name as Jordan Lee and your date of birth as April 12th, 1990.
+[071.62s] OFFICE_AGENT: Is that correct? If so, could you please spell your first and last name for me?
+[073.27s] PATIENT_BOT: Yes, that’s correct. My name is spelled Jordan Lee. First name J-O-R-D-A-N, last name L-E-E.
+[099.11s] OFFICE_AGENT: Would you like to use your phone number to help look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know and we can confirm your name and date of birth again.
+[100.95s] PATIENT_BOT: I’m not totally sure which number you have on file, since this might be a shared line. If it’s easier, you can just confirm with my name and date of birth again.
+[116.18s] OFFICE_AGENT: No problem. Could you please spell your first and last name for me one more time, along with your date of birth?
+[118.17s] PATIENT_BOT: Jordan Lee. First name J-O-R-D-A-N. Last name L-E-E. Date of birth is April 12, 1990.
+[147.66s] OFFICE_AGENT: I have your name as Jordan Lee, date of birth April 12, 1990, and your phone number as 260-544-6406. Is all of that correct?
+[149.66s] PATIENT_BOT: Yes, that looks right. So, could we go ahead and move my appointment tomorrow afternoon to Friday morning? I’ve got a work conflict and really need to shift it.
+[167.02s] OFFICE_AGENT: I'm unable to locate your record in our system, so I can't reschedule your appointment right now. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.
+[167.39s] PATIENT_BOT: Okay, thanks for trying. I’ll stay
+[171.83s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[172.99s] PATIENT_BOT: Oh—okay then. I guess I’ll need to call back or wait for support to follow up. Thanks anyway.

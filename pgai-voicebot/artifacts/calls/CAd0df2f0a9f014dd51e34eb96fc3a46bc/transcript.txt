@@ -1,0 +1,19 @@
+[005.96s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[015.78s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[017.97s] PATIENT_BOT: Hi, yeah, I’m trying to figure out where you’re located. Could you tell me the address, or at least which part of town you’re in?
+[039.71s] OFFICE_AGENT: We're located at 1234 Recovery Way, Suite 200, Austin. Would you like any other clinic details?
+[040.99s] PATIENT_BOT: Thanks, that helps. Actually, while I’ve got you, I’d like to schedule an appointment. Could you help me set something up?
+[057.57s] OFFICE_AGENT: I see you're calling from the number we have on file. Am I speaking with Alex?
+[058.98s] PATIENT_BOT: Yes, this is Alex. I’m calling from the number you have on file. If you need to verify, my date of birth is April 12, 1990.
+[071.44s] OFFICE_AGENT: Thanks, Alex.
+[084.79s] OFFICE_AGENT: What kind of appointment would you like to schedule today? For example, is this for a routine visit, a follow-up, a new patient consultation, or something else?
+[086.04s] PATIENT_BOT: A routine visit would be great. I just want to check in about some ongoing joint stiffness and make sure everything’s on track.
+[104.70s] OFFICE_AGENT: Thanks for sharing that. Do you have a specific provider you'd like to see, or are you open to any available provider?
+[106.16s] PATIENT_BOT: I’m open to any available provider. If there’s someone you recommend for this kind of routine joint check, that’s totally fine with me.
+[139.82s] OFFICE_AGENT: Let me check for the soonest available appointments with any provider for your routine visit. One moment. You already have an office visit scheduled for Tuesday, August 18th at 9:30 a.m. Since you can't book another routine visit of the same type right now, would you like to keep this appointment, reschedule it, or cancel it?
+[142.34s] PATIENT_BOT: Okay, let’s sort out what to do with that existing visit.
+[142.34s] PATIENT_BOT: I didn’t realize I already had one booked
+[159.47s] OFFICE_AGENT: No problem. Would you like to keep your appointment on Tuesday at 9:30 a.m., reschedule it for another time, or cancel it?
+[161.44s] PATIENT_BOT: I’ll keep it. Before we wrap, could you please confirm the appointment details back to me, including the location address and any provider name if it’s assigned?
+[189.11s] OFFICE_AGENT: Your appointment is set for Tuesday, August 18th at 9:30 a.m. The clinic address is 1234 Recovery Way, Suite 200, Austin. Is there anything else you'd like to check or update before we finish?
+[191.00s] PATIENT_BOT: That sounds right, and thanks for confirming the time and address. I don’t have anything else to update right now, so I’ll see you then. Have a good day.

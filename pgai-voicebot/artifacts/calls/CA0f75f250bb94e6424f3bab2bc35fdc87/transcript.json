@@ -1,0 +1,92 @@
+[
+  {
+    "elapsed_seconds": 6.12,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 6.6,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Alex Morgan. I",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 15.73,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thank you for calling PIP. Hello, how can I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.54,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, I\u2019d like to schedule a routine appointment for next week, if possible. I\u2019m flexible, but I\u2019d prefer a morning slot. Could you share two options I can choose from?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 36.33,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'd be happy to help with that. Before we continue, would you like to create a demo patient profile? Please use a first and last name to get started.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 37.01,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s fine. My name is Alex Morgan.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 59.24,
+    "speaker": "OFFICE_AGENT",
+    "text": "Your patient profile is set up and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 60.97,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019d like to book a routine appointment next week, preferably in the morning. Could you give me two morning options to choose from, and then I\u2019ll pick one and confirm the date and time?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 84.68,
+    "speaker": "OFFICE_AGENT",
+    "text": "Here are two morning options for next week, both on Monday, August 17th. You can choose 10 a.m. with Dr. Zbigniew Lukowski or 10:30 a.m. with Dr. Zbigniew Lukowski.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 86.39,
+    "speaker": "OFFICE_AGENT",
+    "text": "Which one would you like to book?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 88.23,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019ll take the 10:30 a.m. slot with Dr. Zygmunt Lukowski. Could you please confirm the appointment date and time before we wrap up?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 118.27,
+    "speaker": "OFFICE_AGENT",
+    "text": "Your appointment is confirmed for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of current medications, and any imaging discs if you have them.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 120.35,
+    "speaker": "PATIENT_BOT",
+    "text": "Perfect, thanks for confirming. So I\u2019m set for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski. I\u2019ll bring my ID, insurance card, and a current medication list. Appreciate the help",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 152.4,
+    "speaker": "OFFICE_AGENT",
+    "text": "You're all set for Monday, August 17th at 10:30 a.m. with Dr. Zbigniew Lukowski. Just bring your ID, insurance card, medication list, and any imaging discs you have. Let me know if you need anything else!",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 153.25,
+    "speaker": "PATIENT_BOT",
+    "text": "That\u2019s everything I need. Thanks for your help and I\u2019ll see you then. Have a great day.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "elapsed_seconds": 6.69,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 9.59,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 11.69,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, this is Alex Morgan. I\u2019m hoping to schedule an appointment, ideally something soon if you have availability.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 15.93,
+    "speaker": "OFFICE_AGENT",
+    "text": "part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 18.08,
+    "speaker": "PATIENT_BOT",
+    "text": "I\u2019m calling Pivot Point Orthopedics, right? I heard a different name just now, so I want to make sure I\u2019m in the right place. If so, I\u2019d like to schedule an appointment soon if possible.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 28.79,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in armed for this office turn.",
+    "source_event": "input_audio_buffer.speech_started"
+  },
+  {
+    "elapsed_seconds": 30.93,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in disarmed: office turn ended before the trigger threshold.",
+    "source_event": "input_audio_buffer.speech_stopped"
+  },
+  {
+    "elapsed_seconds": 30.93,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in armed for this office turn.",
+    "source_event": "input_audio_buffer.speech_started"
+  },
+  {
+    "elapsed_seconds": 31.31,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can you please provide your date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 33.44,
+    "speaker": "SYSTEM",
+    "text": "Intentional barge-in triggered: requesting an out-of-turn patient response while the office agent is still speaking.",
+    "source_event": "intentional_barge_in.triggered"
+  },
+  {
+    "elapsed_seconds": 35.28,
+    "speaker": "PATIENT_BOT",
+    "text": "Before I forget, I\u2019m only available in the afternoons this week.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 37.06,
+    "speaker": "OFFICE_AGENT",
+    "text": "I'll use it to look up your chart.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 37.5,
+    "speaker": "PATIENT_BOT",
+    "text": "April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 55.2,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, I have your name as Alex Morgan and your date of birth as April 12th, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 56.01,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Alex Morgan, April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 70.63,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 77.22,
+    "speaker": "OFFICE_AGENT",
+    "text": "If you're not sure, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 78.79,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, I can use the phone number on file. It should be 260-544-6406.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 103.43,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 260-544-6406, and your date of birth is April 12, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 105.39,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. The phone number is 260-544-6406, and my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 121.78,
+    "speaker": "OFFICE_AGENT",
+    "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 128.42,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like me to connect you to our patient support team?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 130.36,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, please connect me. Before we finish, could you confirm they\u2019ll follow up to help schedule an appointment, ideally for an afternoon slot if one is available?",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 134.34,
+    "speaker": "OFFICE_AGENT",
+    "text": "Transferring you now, thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 134.54,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks. I",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 139.48,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 140.46,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks anyway. I\u2019ll wait for a follow-up from the clinic support team. Have a good day.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

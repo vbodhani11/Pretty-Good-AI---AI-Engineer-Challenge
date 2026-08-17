@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: pgai-voicebot
+Version: 0.1.0
+Summary: Automated patient voice caller for the Pretty Good AI engineering challenge
+Requires-Python: >=3.11
+Requires-Dist: fastapi<1,>=0.116
+Requires-Dist: uvicorn[standard]<1,>=0.35
+Requires-Dist: twilio<10,>=9.7
+Requires-Dist: websockets<16,>=15
+Requires-Dist: httpx<1,>=0.28
+Requires-Dist: python-dotenv<2,>=1.1
+Requires-Dist: pydantic-settings<3,>=2.10
+Requires-Dist: python-multipart<1,>=0.0.20
+Requires-Dist: openai<3,>=1.99
+Requires-Dist: typer<1,>=0.16
+Requires-Dist: truststore<1,>=0.10
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8.4; extra == "dev"
+Requires-Dist: pytest-asyncio<2,>=1.1; extra == "dev"
+Requires-Dist: ruff<1,>=0.12; extra == "dev"

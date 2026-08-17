@@ -1,0 +1,92 @@
+[
+  {
+    "elapsed_seconds": 6.54,
+    "speaker": "OFFICE_AGENT",
+    "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 15.49,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 17.69,
+    "speaker": "PATIENT_BOT",
+    "text": "Hi, I\u2019m calling to cancel my upcoming appointment. Could you help me with that? And I\u2019d also like to make sure there\u2019s nothing left scheduled afterward.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 32.21,
+    "speaker": "OFFICE_AGENT",
+    "text": "Can I have your full name and date of birth?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 33.46,
+    "speaker": "PATIENT_BOT",
+    "text": "My name is Alex Morgan, and my date of birth is April 12, 1990.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 45.21,
+    "speaker": "OFFICE_AGENT",
+    "text": "Just to confirm, can you please spell your first and last name for me?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 47.31,
+    "speaker": "PATIENT_BOT",
+    "text": "Sure. First name Alex, A L E X. Last name Morgan, M O R G A N.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 70.21,
+    "speaker": "OFFICE_AGENT",
+    "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 71.93,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, the phone number on file should be 260-544-6406.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 91.89,
+    "speaker": "OFFICE_AGENT",
+    "text": "I have your phone number as 260-544-6406 and your date of birth as April 12, 1990. Is that correct?",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 94.06,
+    "speaker": "PATIENT_BOT",
+    "text": "Yes, that\u2019s correct. Please go ahead and cancel the upcoming appointment, and let me know if there\u2019s any cancellation fee. After that, I\u2019d like a clear confirmation that nothing else is scheduled.",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 107.71,
+    "speaker": "OFFICE_AGENT",
+    "text": "Thanks for you now, thank you.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 108.05,
+    "speaker": "PATIENT_BOT",
+    "text": "Okay, thanks\u2014I'll wait",
+    "source_event": "response.output_audio_transcript.done"
+  },
+  {
+    "elapsed_seconds": 112.58,
+    "speaker": "OFFICE_AGENT",
+    "text": "Hello, you've reached the Pretty Good AI test line. Goodbye.",
+    "source_event": "conversation.item.input_audio_transcription.completed"
+  },
+  {
+    "elapsed_seconds": 114.94,
+    "speaker": "PATIENT_BOT",
+    "text": "Oh\u2014 okay. It sounds like I got disconnected before you confirmed anything. I didn\u2019t hear whether the appointment was canceled or if there\u2019s a fee. I\u2019ll call back to verify everything.",
+    "source_event": "response.output_audio_transcript.done"
+  }
+]

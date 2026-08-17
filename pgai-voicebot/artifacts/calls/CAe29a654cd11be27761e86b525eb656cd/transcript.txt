@@ -1,0 +1,24 @@
+[006.84s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[017.00s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. I'm Ann LB today.
+[019.81s] PATIENT_BOT: Hi, this is Jamie Rivera. I’m a prospective patient, and I have a common commercial insurance plan. Can you tell me if you accept it? And just to be clear, I’m asking whether you accept the plan, not assuming that guarantees
+[044.32s] OFFICE_AGENT: Pivot Point Orthopedics welcomes new patients and accepts most commercial insurance plans. If you'd like, I can help you check your specific insurance or answer any other questions about getting started. What else can I help with?
+[045.81s] PATIENT_BOT: Okay, thanks. What do you need from me to check my specific insurance—just the plan name, or more details?
+[068.11s] OFFICE_AGENT: To check your specific insurance, I'll need a few details from you, like your insurance card information. If you're ready, I can walk you through the process. Would you like to get started?
+[070.30s] PATIENT_BOT: Before we jump into that, what should I bring to the visit in general? Like, do I need the physical insurance card, an ID, any paperwork, that kind of thing?
+[099.01s] OFFICE_AGENT: For your first visit, please bring your physical insurance card, a photo ID, and any recent medical records or imaging related to your orthopedic concerns. If you have a referral or paperwork from another provider, bring that too. Let me know if you have more questions or want to check your insurance now.
+[101.00s] PATIENT_BOT: That’s helpful, thanks. If you can’t confirm coverage before the visit, what should I do? Should I plan to pay out of pocket and get reimbursed later, or reschedule?
+[117.86s] OFFICE_AGENT: If we can't confirm your coverage before your visit, you can still come in. You may need to pay out of pocket.
+[134.02s] OFFICE_AGENT: at the time of your appointment, and we'll give you paperwork to help with insurance reimbursement. If you'd rather wait, you can reschedule. Let me know how you'd like to proceed or if you want to check your insurance now.
+[135.82s] PATIENT_BOT: Okay, that makes sense. Let’s go ahead and try to check it now. I have my card handy—what information do you want me to read off first?
+[153.30s] OFFICE_AGENT: I see you're calling from the number we have on file. Am I speaking with Alex?
+[155.27s] PATIENT_BOT: Actually, it’s Jamie Rivera, not Alex. I’m a new prospective patient. Could you confirm you have the right name before we go on?
+[174.46s] OFFICE_AGENT: Thank you for clarifying. Could you please provide your full name and date of birth? This will help me get started.
+[175.64s] PATIENT_BOT: Jamie Rivera. And my date of birth is April 12, 1990.
+[188.19s] OFFICE_AGENT: Just to be sure I have everything correct, could you please spell your first and last name for me?
+[189.99s] PATIENT_BOT: Sure. Jamie is spelled J A M I E, and Rivera is R I V E R A.
+[216.08s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you would have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[218.30s] PATIENT_BOT: I’m not sure you’d have a number on file yet, since I’m new. I can give you a phone number to use, though. Use 555-014-8892.
+[245.04s] OFFICE_AGENT: I have your phone number as 555-014-8892 and your date of birth as April 12, 1990. Is that correct?
+[246.86s] PATIENT_BOT: Yes, that’s correct. Before we move on, can you confirm what you’ll need next from my insurance card, like the plan name and member ID, so I can read it to you?
+[268.24s] OFFICE_AGENT: Since you're a new patient and not yet in our system, I can't check your insurance directly right now. I'll connect you to our patient support team so they can help you with your insurance details. Please stay on the line. Transferring you now. Thank you.
+[277.02s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.

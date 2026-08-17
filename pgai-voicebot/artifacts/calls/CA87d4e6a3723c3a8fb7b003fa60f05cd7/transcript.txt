@@ -1,0 +1,13 @@
+[006.67s] OFFICE_AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[016.25s] OFFICE_AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[018.22s] PATIENT_BOT: Hi, this is Alex Morgan. I’d like to schedule an appointment for Sunday at 10 AM, if that’s available.
+[029.27s] OFFICE_AGENT: Alex, can you please provide your date of birth?
+[029.92s] PATIENT_BOT: Yes, it’s April 12, 1990.
+[048.28s] OFFICE_AGENT: Just to confirm, can you please spell your first and last name for me? I have your date of birth as April 12th, 1990.
+[049.81s] PATIENT_BOT: Sure. First name Alex, A-L-E-X. Last name Morgan, M-O-R-G-A-N. And yes, that date of birth is correct.
+[072.60s] OFFICE_AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+[075.23s] PATIENT_BOT: Yes, please use the phone number on file. It should be 260-544-6406. Could you confirm you have 260-544-6406?
+[097.25s] OFFICE_AGENT: I have your number as 260-544-6406. Is that correct?
+[099.43s] PATIENT_BOT: Yes, that’s correct, 260-544-6406. I’m hoping to book Sunday at 10 AM if you have that. If you’re closed or that’s not available, a reasonable weekday time would be fine
+[117.95s] OFFICE_AGENT: Transferring you now. Thank you.
+[125.82s] OFFICE_AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
